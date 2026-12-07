@@ -78,6 +78,17 @@ explains them.
 | `docs/EDITING.md` | the parts you change: storyboard, cast and register, Python code, output formatting |
 | `docs/SETUP.md` | first-time installation |
 
+## How this was built
+
+This sample was prepared with Claude (Anthropic) as a co-author, and the
+commit history records it. Gene Harris designed the pipeline and the
+lesson format, ran it on real lessons, and reviewed the result. Claude
+wrote or rewrote the documentation in `docs/`[, helped turn the working
+pipeline into this sanitized sample, wrote the invented coffee-shop cast
+and storyboard, and helped write and review the unit tests]. The lessons
+the pipeline generates are model output and need a teacher's correction
+(see Notes below).
+
 ## Notes
 
 - The generated lessons are meant to be corrected by a teacher before
