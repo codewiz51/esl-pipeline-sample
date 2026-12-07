@@ -12,7 +12,7 @@ tests are the real ones. License: MIT (see `LICENSE`).
 
 ## Try it in five minutes, with no model
 
-You need Python 3.7 or later and `requests`:
+You need Python 3.7 or later and `requests`. Converting lessons to Word (`toDocx.py`) also needs pandoc (`brew install pandoc`); the tests and the mock demo do not. To try it:
 
 ```bash
 python3 -m venv venv && source venv/bin/activate
